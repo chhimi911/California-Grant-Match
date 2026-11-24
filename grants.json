@@ -1,69 +1,9 @@
 {
-  "lastUpdated": "2026-11-16T23:44:13.679Z",
+  "lastUpdated": "2026-11-24T02:12:10.490Z",
   "source": "California Grants Portal via the California Open Data Portal",
   "resourceId": "111c8c88-21f6-453c-ae2c-b4785a0624f5",
-  "grantCount": 156,
+  "grantCount": 158,
   "grants": [
-    {
-      "id": "192300",
-      "title": "2026 Local Partnership Competitive Program",
-      "agency": "Transportation Commission",
-      "summary": "The primary objective of this program is to provide funding to counties, cities, districts, and regional transportation agencies in which voters have approved fees or taxes dedicated solely to transportation improvements or that have imposed fees, including uniform developer fees, dedicated solely to transportation improvements.",
-      "categories": [
-        "Transportation"
-      ],
-      "applicantTypes": [
-        "public agency"
-      ],
-      "counties": [
-        "Statewide"
-      ],
-      "openDate": "2026-09-30",
-      "closeDate": "2026-11-18",
-      "amountMin": null,
-      "amountMax": null,
-      "applyUrl": "https://catc.ca.gov/programs/sb1/local-partnership-program"
-    },
-    {
-      "id": "192294",
-      "title": "2026 Solutions for Congested Corridors Program",
-      "agency": "Transportation Commission",
-      "summary": "The purpose of the Solutions for Congested Corridors Program is to provide funding to achieve a balanced set of transportation, environmental, and community access improvements to reduce congestion throughout the state.",
-      "categories": [
-        "Transportation"
-      ],
-      "applicantTypes": [
-        "public agency"
-      ],
-      "counties": [
-        "Statewide"
-      ],
-      "openDate": "2026-09-30",
-      "closeDate": "2026-11-19",
-      "amountMin": null,
-      "amountMax": null,
-      "applyUrl": "https://catc.ca.gov/programs/sb1/solutions-for-congested-corridors-program"
-    },
-    {
-      "id": "192288",
-      "title": "2026 Trade Corridor Enhancement Program",
-      "agency": "Transportation Commission",
-      "summary": "The purpose of the Trade Corridor Enhancement Program is to provide funding for infrastructure improvements on federally designated Trade Corridors of National and Regional Significance, on California's portion of the National Highway Freight Network, as identified in California Freight Mobility Plan, and along other corridors that have a high volume of…",
-      "categories": [
-        "Transportation"
-      ],
-      "applicantTypes": [
-        "public agency"
-      ],
-      "counties": [
-        "Statewide"
-      ],
-      "openDate": "2026-09-30",
-      "closeDate": "2026-11-20",
-      "amountMin": null,
-      "amountMax": null,
-      "applyUrl": "https://catc.ca.gov/programs/sb1/trade-corridor-enhancement-program"
-    },
     {
       "id": "192465",
       "title": "FY 2025 Next Generation Warning System (NGWS) for Early Earthquake Warning (EEW) Grant Program CFO",
@@ -174,6 +114,30 @@
       "applyUrl": "https://wildlife.ca.gov/Grants/Restoration-Grants"
     },
     {
+      "id": "192864",
+      "title": "High Road to Construction Careers 2026",
+      "agency": "Workforce Development Board",
+      "summary": "The California Workforce Development Board (CWDB), in partnership with the California Department of Transportation (Caltrans), is offering $19 million in grants for the High Road to Construction Careers 2026 (HRCC 2026) Grant Program. This second round of funding is a competitive opportunity during the 2026-27 state fiscal year.",
+      "categories": [
+        "Disadvantaged Communities",
+        "Education",
+        "Employment, Labor & Training"
+      ],
+      "applicantTypes": [
+        "business",
+        "nonprofit",
+        "public agency"
+      ],
+      "counties": [
+        "Statewide"
+      ],
+      "openDate": "2026-10-28",
+      "closeDate": "2026-12-03",
+      "amountMin": null,
+      "amountMax": null,
+      "applyUrl": "https://cwdb.ca.gov/cwdb-home/grant-information/hrcc-2026-r2/"
+    },
+    {
       "id": "194241",
       "title": "2027 CNIP Expansion – WIC, WIC Farmers’ Market Nutrition Program and Senior Farmers’ Market Nutrition Program",
       "agency": "CA Department of Food and Agriculture",
@@ -194,30 +158,6 @@
       "amountMin": 10000,
       "amountMax": 300000,
       "applyUrl": "https://cafarmtofork.cdfa.ca.gov/farm_to_fork/grants/cnip.html"
-    },
-    {
-      "id": "192864",
-      "title": "High Road to Construction Careers 2026",
-      "agency": "Workforce Development Board",
-      "summary": "The California Workforce Development Board (CWDB), in partnership with the California Department of Transportation (Caltrans), is offering $19 million in grants for the High Road to Construction Careers 2026 (HRCC 2026) Grant Program. This second round of funding is a competitive opportunity during the 2026-27 state fiscal year.",
-      "categories": [
-        "Disadvantaged Communities",
-        "Education",
-        "Employment, Labor & Training"
-      ],
-      "applicantTypes": [
-        "business",
-        "nonprofit",
-        "public agency"
-      ],
-      "counties": [
-        "Statewide"
-      ],
-      "openDate": "2026-10-06",
-      "closeDate": "2026-12-05",
-      "amountMin": null,
-      "amountMax": null,
-      "applyUrl": "https://cwdb.ca.gov/cwdb-home/grant-information/hrcc-2026-r2/"
     },
     {
       "id": "192621",
@@ -325,28 +265,48 @@
       "applyUrl": "https://www.waterboards.ca.gov/water_issues/programs/nps/319grants.html"
     },
     {
-      "id": "194472",
-      "title": "Psychedelic Precision Medicine Research with Veterans",
-      "agency": "CA Health and Human Services Agency",
-      "summary": "The California Initiative to Advance Precision Medicine (CIAPM) within the California Health and Human Services Agency (CalHHS) will award $4 million to support approximately two project teams (up to $2 million per team) conducting psychedelic research with veterans in California over a three- to four-year project term.",
+      "id": "194916",
+      "title": "2026 National School Lunch Program Equipment Assistance Grant",
+      "agency": "CA Department of Education",
+      "summary": "The intent of the grant funds is to allow School Food Authorities (SFA) to purchase food service equipment to serve healthier meals, replace outdated or worn equipment, improve procurement of foods, improve food safety, improve the lunchroom to be more appealing to students, help support the maintenance of an existing kitchen or the establishment of a new…",
       "categories": [
-        "Disadvantaged Communities",
-        "Health & Human Services",
-        "Science, Technology, and Research & Development",
-        "Veterans & Military"
+        "Education",
+        "Food & Nutrition"
       ],
       "applicantTypes": [
+        "other",
+        "public agency"
+      ],
+      "counties": [
+        "Statewide"
+      ],
+      "openDate": "2026-11-20",
+      "closeDate": "2026-12-18",
+      "amountMin": 1001,
+      "amountMax": 100000,
+      "applyUrl": "https://www.cde.ca.gov/ls/nu/sn/eag.asp"
+    },
+    {
+      "id": "162027",
+      "title": "County Medical Services Program Loan Repayment Program (CMSPLRP) 2026 Application",
+      "agency": "Department of Health Care Access and Information",
+      "summary": "Attracting and retaining quality healthcare professionals is an integral component of local healthcare delivery systems.",
+      "categories": [
+        "Health & Human Services"
+      ],
+      "applicantTypes": [
+        "business",
         "nonprofit",
         "public agency"
       ],
       "counties": [
         "Statewide"
       ],
-      "openDate": "2026-11-12",
-      "closeDate": "2026-12-18",
-      "amountMin": 2000000,
-      "amountMax": 2000000,
-      "applyUrl": "https://ciapm.chhs.ca.gov/activity/research/veterans/index.html"
+      "openDate": "2026-11-18",
+      "closeDate": "2027-01-02",
+      "amountMin": null,
+      "amountMax": null,
+      "applyUrl": "https://hcai.ca.gov/document/2025-26-cmsp-grant-guide/"
     },
     {
       "id": "193827",
@@ -416,6 +376,26 @@
       "applyUrl": "https://caloes.intelligrants.com/"
     },
     {
+      "id": "194670",
+      "title": "2026-27 Human Trafficking Victim Assistance (HV) Program",
+      "agency": "Governor's Office of Emergency Services",
+      "summary": "The purpose of the Program is for human trafficking victim service organizations to provide comprehensive services, as described in Government Code section 8590.6, to victims/survivors of human trafficking, including sex and labor trafficking.",
+      "categories": [
+        "Health & Human Services"
+      ],
+      "applicantTypes": [
+        "nonprofit"
+      ],
+      "counties": [
+        "Statewide"
+      ],
+      "openDate": "2026-11-13",
+      "closeDate": "2027-01-12",
+      "amountMin": 1,
+      "amountMax": 667000,
+      "applyUrl": "https://caloes.intelligrants.com/"
+    },
+    {
       "id": "194175",
       "title": "Land and Water Conservation Fund (LWCF)",
       "agency": "Department of Parks and Recreation",
@@ -435,6 +415,26 @@
       "amountMin": null,
       "amountMax": null,
       "applyUrl": "https://www.parks.ca.gov/?page_id=21360"
+    },
+    {
+      "id": "194907",
+      "title": "FFY2026-27 Prosecutorial Restorative Justice Pilot (PJ) Program",
+      "agency": "Governor's Office of Emergency Services",
+      "summary": "Provide victims/survivors with access to restorative justice practices.",
+      "categories": [
+        "Law, Justice, and Legal Services"
+      ],
+      "applicantTypes": [
+        "public agency"
+      ],
+      "counties": [
+        "Statewide"
+      ],
+      "openDate": "2026-11-19",
+      "closeDate": "2027-01-22",
+      "amountMin": 1,
+      "amountMax": 400000,
+      "applyUrl": "https://www.caloes.ca.gov/"
     },
     {
       "id": "190524",
@@ -581,6 +581,30 @@
       "amountMin": null,
       "amountMax": null,
       "applyUrl": "https://www.hcd.ca.gov/grants-and-funding/programs-active/permanent-local-housing-allocation"
+    },
+    {
+      "id": "194472",
+      "title": "Psychedelic Precision Medicine Research with Veterans",
+      "agency": "CA Health and Human Services Agency",
+      "summary": "The California Initiative to Advance Precision Medicine (CIAPM) within the California Health and Human Services Agency (CalHHS) will award $4 million to support approximately two project teams (up to $2 million per team) conducting psychedelic research with veterans in California over a three- to four-year project term.",
+      "categories": [
+        "Disadvantaged Communities",
+        "Health & Human Services",
+        "Science, Technology, and Research & Development",
+        "Veterans & Military"
+      ],
+      "applicantTypes": [
+        "nonprofit",
+        "public agency"
+      ],
+      "counties": [
+        "Statewide"
+      ],
+      "openDate": "2026-11-12",
+      "closeDate": "2027-06-04",
+      "amountMin": 2000000,
+      "amountMax": 2000000,
+      "applyUrl": "https://ciapm.chhs.ca.gov/activity/research/veterans/index.html"
     },
     {
       "id": "57630",
@@ -2241,6 +2265,40 @@
       "amountMin": null,
       "amountMax": null,
       "applyUrl": "https://sdrc.ca.gov/proposition-4-2024-climate-bond/"
+    },
+    {
+      "id": "194676",
+      "title": "Prop 4 Invasive Species Grant",
+      "agency": "CA Department of Food and Agriculture",
+      "summary": "The Prop 4 Invasive Species Grant (ISG) supports efforts to minimize the ecological, economic, and human health impacts of invasive species that have been or are likely to be detected in California with preference for projects that restore and protect biodiversity and ecosystem health.",
+      "categories": [
+        "Agriculture",
+        "Animal Services",
+        "Disadvantaged Communities",
+        "Disaster Prevention & Relief",
+        "Education",
+        "Energy",
+        "Environment & Water",
+        "Health & Human Services",
+        "Housing, Community and Economic Development",
+        "Parks & Recreation",
+        "Science, Technology, and Research & Development"
+      ],
+      "applicantTypes": [
+        "business",
+        "nonprofit",
+        "other",
+        "public agency",
+        "tribal"
+      ],
+      "counties": [
+        "Statewide"
+      ],
+      "openDate": null,
+      "closeDate": null,
+      "amountMin": 250000,
+      "amountMax": 1000000,
+      "applyUrl": "https://www.iscc.ca.gov/climate-bond-funding.html"
     },
     {
       "id": "30926",
