@@ -1,144 +1,9 @@
 {
-  "lastUpdated": "2026-12-01T05:46:01.877Z",
+  "lastUpdated": "2026-12-08T04:23:00.887Z",
   "source": "California Grants Portal via the California Open Data Portal",
   "resourceId": "111c8c88-21f6-453c-ae2c-b4785a0624f5",
-  "grantCount": 157,
+  "grantCount": 156,
   "grants": [
-    {
-      "id": "192057",
-      "title": "REHABILITATIVE INVESTMENT GRANTS FOR HEALING AND TRANSFORMATION (RIGHT) GRANT 4.0",
-      "agency": "CA Department of Corrections and Rehabilitation",
-      "summary": "This Grant is to provide support to eligible community-based, nonprofit organizations for the purpose of delivering trauma-informed, rehabilitative and/or restorative justice programming in CDCR institutions.",
-      "categories": [
-        "Health & Human Services"
-      ],
-      "applicantTypes": [
-        "nonprofit"
-      ],
-      "counties": [
-        "Statewide"
-      ],
-      "openDate": "2026-10-01",
-      "closeDate": "2026-11-30",
-      "amountMin": null,
-      "amountMax": null,
-      "applyUrl": "https://www.cdcr.ca.gov/rehabilitation/grants/"
-    },
-    {
-      "id": "192603",
-      "title": "Cannabis Equity Grants Program for Local Jurisdictions",
-      "agency": "Governor's Office of Business and Economic Development",
-      "summary": "The purpose of the Cannabis Equity Grants Program for Local Jurisdictions is to advance economic justice for populations and communities impacted by cannabis prohibition and the War on Drugs by providing support to local jurisdictions as they promote equity in California and eliminate barriers to enter the newly regulated cannabis industry for equity program…",
-      "categories": [
-        "Housing, Community and Economic Development"
-      ],
-      "applicantTypes": [
-        "public agency"
-      ],
-      "counties": [
-        "Statewide"
-      ],
-      "openDate": "2026-10-08",
-      "closeDate": "2026-12-01",
-      "amountMin": null,
-      "amountMax": null,
-      "applyUrl": "https://business.ca.gov/CEG"
-    },
-    {
-      "id": "152751",
-      "title": "2025–26 After School Education and Safety grant program (Round 2)",
-      "agency": "CA Department of Education",
-      "summary": "The purpose of the After School Education and Safety Program is to create incentives for establishing locally-driven Expanded Learning programs, including after school programs that partner with public schools and communities to provide academic and literacy support, and safe, constructive alternatives for youth.",
-      "categories": [
-        "Disadvantaged Communities",
-        "Education"
-      ],
-      "applicantTypes": [
-        "public agency"
-      ],
-      "counties": [
-        "Statewide"
-      ],
-      "openDate": "2025-11-05",
-      "closeDate": "2026-12-03",
-      "amountMin": 50000,
-      "amountMax": 203500,
-      "applyUrl": "https://www.cde.ca.gov/fg/fo/r27/ases25rfaround2.asp"
-    },
-    {
-      "id": "193758",
-      "title": "Mojave Desert Tortoise Recovery",
-      "agency": "Department of Fish and Wildlife",
-      "summary": "The California Department of Fish and Wildlife (CDFW) is offering $2 million in grant funding to develop or enhance Mojave Desert tortoise (Gopherus agassizii) Recovery. This funding supports projects that produce measurable, near-term progress toward Mojave Desert Tortoise recovery in California, prioritizing actions with a strong evidence base and the…",
-      "categories": [
-        "Environment & Water"
-      ],
-      "applicantTypes": [
-        "business",
-        "nonprofit",
-        "public agency",
-        "tribal"
-      ],
-      "counties": [
-        "Imperial",
-        "Inyo",
-        "Kern",
-        "Los Angeles",
-        "Riverside",
-        "San Bernardino"
-      ],
-      "openDate": "2026-10-21",
-      "closeDate": "2026-12-03",
-      "amountMin": null,
-      "amountMax": null,
-      "applyUrl": "https://wildlife.ca.gov/Grants/Restoration-Grants"
-    },
-    {
-      "id": "192864",
-      "title": "High Road to Construction Careers 2026",
-      "agency": "Workforce Development Board",
-      "summary": "The California Workforce Development Board (CWDB), in partnership with the California Department of Transportation (Caltrans), is offering $19 million in grants for the High Road to Construction Careers 2026 (HRCC 2026) Grant Program. This second round of funding is a competitive opportunity during the 2026-27 state fiscal year.",
-      "categories": [
-        "Disadvantaged Communities",
-        "Education",
-        "Employment, Labor & Training"
-      ],
-      "applicantTypes": [
-        "business",
-        "nonprofit",
-        "public agency"
-      ],
-      "counties": [
-        "Statewide"
-      ],
-      "openDate": "2026-10-28",
-      "closeDate": "2026-12-03",
-      "amountMin": null,
-      "amountMax": null,
-      "applyUrl": "https://cwdb.ca.gov/cwdb-home/grant-information/hrcc-2026-r2/"
-    },
-    {
-      "id": "194241",
-      "title": "2027 CNIP Expansion – WIC, WIC Farmers’ Market Nutrition Program and Senior Farmers’ Market Nutrition Program",
-      "agency": "CA Department of Food and Agriculture",
-      "summary": "CNIP was established to encourage the purchase and consumption of healthy, California-grown fresh fruits, vegetables, and nuts by nutrition benefit clients, including CalFresh, WIC, WIC FMNP, and SFMNP clients.",
-      "categories": [
-        "Agriculture",
-        "Food & Nutrition",
-        "Health & Human Services"
-      ],
-      "applicantTypes": [
-        "nonprofit"
-      ],
-      "counties": [
-        "Statewide"
-      ],
-      "openDate": "2026-10-30",
-      "closeDate": "2026-12-04",
-      "amountMin": 10000,
-      "amountMax": 300000,
-      "applyUrl": "https://cafarmtofork.cdfa.ca.gov/farm_to_fork/grants/cnip.html"
-    },
     {
       "id": "192621",
       "title": "Trauma Recovery Center Grant Fiscal Year 27/28",
@@ -439,6 +304,32 @@
       "applyUrl": "https://wildlife.ca.gov/Grants/Duck-Stamp"
     },
     {
+      "id": "195099",
+      "title": "CDFA Winegrape Pest and Disease Prevention Research and Outreach",
+      "agency": "CA Department of Food and Agriculture",
+      "summary": "The California Department of Food and Agriculture Winegrape Pest and Disease Prevention Research and Outreach Program provides funding support to research and outreach projects focused on protecting vineyards, preventing the spread of pests and diseases, and delivering practical and sustainable solutions.",
+      "categories": [
+        "Agriculture",
+        "Environment & Water",
+        "Food & Nutrition",
+        "Science, Technology, and Research & Development"
+      ],
+      "applicantTypes": [
+        "individual",
+        "nonprofit",
+        "public agency",
+        "tribal"
+      ],
+      "counties": [
+        "Statewide"
+      ],
+      "openDate": "2026-12-01",
+      "closeDate": "2027-01-31",
+      "amountMin": null,
+      "amountMax": null,
+      "applyUrl": "https://www.cdfa.ca.gov/pdcp/grants/"
+    },
+    {
       "id": "190524",
       "title": "Division of Boating and Waterways Local Assistance Boat Launching Facility Grant Program FY27",
       "agency": "Department of Parks and Recreation",
@@ -521,6 +412,29 @@
       "amountMin": 1000,
       "amountMax": 10000,
       "applyUrl": "https://dbw.parks.ca.gov/?page_id=28818"
+    },
+    {
+      "id": "195198",
+      "title": "Special Education Parent Action Network (SEPAN) Grant",
+      "agency": "CA State Council on Development Disabilities",
+      "summary": "The California State Council on Developmental Disabilities (SCDD) is accepting proposals for one grant to build and operate the statewide Special Education Parent Action Network (SEPAN). SEPAN’s purpose is to provide parent leaders, pupil advocates, and other stakeholders with information and tools to effectively advocate for policy changes on behalf of…",
+      "categories": [
+        "Education",
+        "Health & Human Services"
+      ],
+      "applicantTypes": [
+        "nonprofit",
+        "public agency",
+        "tribal"
+      ],
+      "counties": [
+        "Statewide"
+      ],
+      "openDate": "2026-12-05",
+      "closeDate": "2027-02-01",
+      "amountMin": 1,
+      "amountMax": 2040000,
+      "applyUrl": "https://scdd.ca.gov/sepan/"
     },
     {
       "id": "171777",
@@ -786,6 +700,28 @@
       "amountMin": null,
       "amountMax": null,
       "applyUrl": "https://www.hcd.ca.gov/grants-and-funding/supernofa"
+    },
+    {
+      "id": "154680",
+      "title": "2027 Active Transportation Program",
+      "agency": "Transportation Commission",
+      "summary": "The Active Transportation Program goals are to: • Increase proportion of trips accomplished by walking, biking & rolling • Increase safety & mobility for nonmotorized users • Advance active transportation efforts of regional agencies to achieve GHG reduction goals • Enhance public health • Ensure disadvantaged communities fully share in benefits of the…",
+      "categories": [
+        "Transportation"
+      ],
+      "applicantTypes": [
+        "nonprofit",
+        "public agency",
+        "tribal"
+      ],
+      "counties": [
+        "Statewide"
+      ],
+      "openDate": null,
+      "closeDate": null,
+      "amountMin": null,
+      "amountMax": null,
+      "applyUrl": "https://catc.ca.gov/programs/active-transportation-program"
     },
     {
       "id": "5302",
@@ -1743,6 +1679,31 @@
       "applyUrl": "https://wcb.ca.gov/Grants"
     },
     {
+      "id": "195138",
+      "title": "Fusion Research and Development Innovation Initiative",
+      "agency": "CA Energy Commission",
+      "summary": "The purpose of this solicitation is to provide cost share funding for eligible projects.",
+      "categories": [
+        "Disadvantaged Communities",
+        "Energy",
+        "Science, Technology, and Research & Development"
+      ],
+      "applicantTypes": [
+        "business",
+        "individual",
+        "public agency",
+        "tribal"
+      ],
+      "counties": [
+        "Statewide"
+      ],
+      "openDate": "2026-12-01",
+      "closeDate": null,
+      "amountMin": null,
+      "amountMax": null,
+      "applyUrl": "https://www.energy.ca.gov/solicitations/2026-11/gfo-26-901-fusion-research-and-development-innovation-initiative"
+    },
+    {
       "id": "9746",
       "title": "GFO-21-901 – Cost Share for Federal Clean Energy Funding Opportunities",
       "agency": "CA Energy Commission",
@@ -2437,7 +2398,7 @@
       "closeDate": null,
       "amountMin": null,
       "amountMax": null,
-      "applyUrl": "https://smmc.ca.gov/grants-redo/"
+      "applyUrl": "https://smmc.ca.gov/grants"
     },
     {
       "id": "117504",
@@ -2459,7 +2420,7 @@
       "closeDate": null,
       "amountMin": null,
       "amountMax": null,
-      "applyUrl": "https://smmc.ca.gov/grants-redo/"
+      "applyUrl": "https://smmc.ca.gov/grants"
     },
     {
       "id": "154743",
@@ -2555,7 +2516,7 @@
       "closeDate": null,
       "amountMin": null,
       "amountMax": null,
-      "applyUrl": "https://smmc.ca.gov/grants-redo/"
+      "applyUrl": "https://smmc.ca.gov/grants"
     },
     {
       "id": "30929",
@@ -3163,6 +3124,29 @@
       "applyUrl": "https://wcb.ca.gov/Programs/Stream-Flow-Enhancement"
     },
     {
+      "id": "195147",
+      "title": "Sustainable Groundwater Management Grant Program",
+      "agency": "Department of Water Resources",
+      "summary": "The Sustainable Groundwater Management Grant Program, funded by Proposition 4, will support projects related to groundwater storage, groundwater banking, groundwater recharge, or instream flow projects that support conjunctive use of groundwater and surface water supplies.",
+      "categories": [
+        "Disadvantaged Communities",
+        "Environment & Water"
+      ],
+      "applicantTypes": [
+        "nonprofit",
+        "public agency",
+        "tribal"
+      ],
+      "counties": [
+        "Statewide"
+      ],
+      "openDate": null,
+      "closeDate": null,
+      "amountMin": null,
+      "amountMax": null,
+      "applyUrl": "https://water.ca.gov/Work-With-Us/Grants-And-Loans/Sustainable-Groundwater"
+    },
+    {
       "id": "1632",
       "title": "Tax-Exempt Equipment Financing Program – CHFFA",
       "agency": "State Treasurer's Office",
@@ -3225,7 +3209,7 @@
       "closeDate": null,
       "amountMin": null,
       "amountMax": null,
-      "applyUrl": "https://smmc.ca.gov/grants-redo/"
+      "applyUrl": "https://smmc.ca.gov/grants"
     },
     {
       "id": "117489",
@@ -3247,7 +3231,7 @@
       "closeDate": null,
       "amountMin": null,
       "amountMax": null,
-      "applyUrl": "https://smmc.ca.gov/grants-redo/"
+      "applyUrl": "https://smmc.ca.gov/grants"
     },
     {
       "id": "117456",
@@ -3269,7 +3253,7 @@
       "closeDate": null,
       "amountMin": null,
       "amountMax": null,
-      "applyUrl": "https://smmc.ca.gov/grants-redo/"
+      "applyUrl": "https://smmc.ca.gov/grants"
     },
     {
       "id": "117480",
@@ -3313,7 +3297,7 @@
       "closeDate": null,
       "amountMin": null,
       "amountMax": null,
-      "applyUrl": "https://smmc.ca.gov/grants-redo/"
+      "applyUrl": "https://smmc.ca.gov/grants"
     },
     {
       "id": "1902",
@@ -3379,7 +3363,7 @@
       "closeDate": null,
       "amountMin": null,
       "amountMax": null,
-      "applyUrl": "https://smmc.ca.gov/grants-redo/"
+      "applyUrl": "https://smmc.ca.gov/grants"
     },
     {
       "id": "1086",
