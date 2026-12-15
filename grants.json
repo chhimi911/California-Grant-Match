@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-08T04:23:00.887Z",
+  "lastUpdated": "2026-12-15T11:59:54.088Z",
   "source": "California Grants Portal via the California Open Data Portal",
   "resourceId": "111c8c88-21f6-453c-ae2c-b4785a0624f5",
-  "grantCount": 156,
+  "grantCount": 161,
   "grants": [
     {
       "id": "192621",
@@ -201,6 +201,26 @@
       "applyUrl": "https://calrecycle.ca.gov/lea/grantsloans/farmranch/fy202526/"
     },
     {
+      "id": "195357",
+      "title": "Technical Assistance Program (TAP) 2026-2027 Rebid",
+      "agency": "Governor's Office of Business and Economic Development",
+      "summary": "This grant is ONLY open to Small Business Technical Assistance Centers. This is NOT a grant to small businesses. TAP seeks to expand advising and training to small businesses entrepreneurs. Funding is for new or enhanced advising and training services to small businesses.",
+      "categories": [
+        "Housing, Community and Economic Development"
+      ],
+      "applicantTypes": [
+        "nonprofit"
+      ],
+      "counties": [
+        "Statewide"
+      ],
+      "openDate": "2026-12-09",
+      "closeDate": "2027-01-07",
+      "amountMin": null,
+      "amountMax": null,
+      "applyUrl": "https://calosba.ca.gov/for-calosba-partners/funding-opportunities-for-partners/"
+    },
+    {
       "id": "194244",
       "title": "FY 2026-27 Human Trafficking Vertical Prosecution (HP) Program",
       "agency": "Governor's Office of Emergency Services",
@@ -219,6 +239,40 @@
       "amountMin": 1,
       "amountMax": 818181,
       "applyUrl": "https://caloes.intelligrants.com/"
+    },
+    {
+      "id": "194676",
+      "title": "Prop 4 Invasive Species Grant",
+      "agency": "CA Department of Food and Agriculture",
+      "summary": "The Prop 4 Invasive Species Grant (ISG) supports efforts to minimize the ecological, economic, and human health impacts of invasive species that have been or are likely to be detected in California with preference for projects that restore and protect biodiversity and ecosystem health.",
+      "categories": [
+        "Agriculture",
+        "Animal Services",
+        "Disadvantaged Communities",
+        "Disaster Prevention & Relief",
+        "Education",
+        "Energy",
+        "Environment & Water",
+        "Health & Human Services",
+        "Housing, Community and Economic Development",
+        "Parks & Recreation",
+        "Science, Technology, and Research & Development"
+      ],
+      "applicantTypes": [
+        "business",
+        "nonprofit",
+        "other",
+        "public agency",
+        "tribal"
+      ],
+      "counties": [
+        "Statewide"
+      ],
+      "openDate": "2026-12-10",
+      "closeDate": "2027-01-08",
+      "amountMin": 250000,
+      "amountMax": 1000000,
+      "applyUrl": "https://www.iscc.ca.gov/climate-bond-funding.html"
     },
     {
       "id": "194670",
@@ -302,6 +356,26 @@
       "amountMin": null,
       "amountMax": null,
       "applyUrl": "https://wildlife.ca.gov/Grants/Duck-Stamp"
+    },
+    {
+      "id": "195414",
+      "title": "Tobacco-Use Prevention and Youth Engagement Grant (Cohort 2027–30)",
+      "agency": "CA Department of Education",
+      "summary": "The purpose of this RFA is to help LEAs develop and implement effective tobacco prevention and education programs, which includes tobacco use intervention and cessation activities, for students in grades six through twelve.",
+      "categories": [
+        "Education"
+      ],
+      "applicantTypes": [
+        "public agency"
+      ],
+      "counties": [
+        "Statewide"
+      ],
+      "openDate": "2026-12-11",
+      "closeDate": "2027-01-22",
+      "amountMin": 75000,
+      "amountMax": 750000,
+      "applyUrl": "https://www.cde.ca.gov/fg/fo/r29/tpyerfa2730.asp"
     },
     {
       "id": "195099",
@@ -457,6 +531,26 @@
       "amountMin": null,
       "amountMax": null,
       "applyUrl": "https://water.ca.gov/Work-With-Us/Grants-And-Loans/Dam-Safety-and-Enhancements-Program"
+    },
+    {
+      "id": "195417",
+      "title": "FY 2026-27 California State Nonprofit Security Grant Program RFP",
+      "agency": "Governor's Office of Emergency Services",
+      "summary": "The purpose of the CSNSGP is to provide funding support for target hardening and other physical security enhancements to nonprofit organizations that are at high risk for violent attacks and hate crimes due to ideology, beliefs, or mission.",
+      "categories": [
+        "Disaster Prevention & Relief"
+      ],
+      "applicantTypes": [
+        "nonprofit"
+      ],
+      "counties": [
+        "Statewide"
+      ],
+      "openDate": "2026-12-14",
+      "closeDate": "2027-02-12",
+      "amountMin": 250000,
+      "amountMax": 500000,
+      "applyUrl": "https://www.caloes.ca.gov/grant-announcement/fy-2026-27-california-state-nonprofit-security-grant-program-rfp/"
     },
     {
       "id": "83138",
@@ -1839,6 +1933,28 @@
       "applyUrl": "https://www.hcd.ca.gov/grants-and-funding/programs-active/home-investment-partnerships-program"
     },
     {
+      "id": "191232",
+      "title": "Homeless Housing, Assistance and Prevention Program ROUND 7 (HHAP 7)",
+      "agency": "Department of Housing and Community Development",
+      "summary": "HHAP 7 grant funding, to be disbursed as third and fourth disbursements of HHAP 6.",
+      "categories": [
+        "Disadvantaged Communities",
+        "Health & Human Services",
+        "Housing, Community and Economic Development"
+      ],
+      "applicantTypes": [
+        "public agency"
+      ],
+      "counties": [
+        "Statewide"
+      ],
+      "openDate": "2026-12-14",
+      "closeDate": null,
+      "amountMin": null,
+      "amountMax": null,
+      "applyUrl": "https://www.hcd.ca.gov/sites/default/files/docs/grants-and-funding/calich/hhap-6-amended-nofa_.pdf"
+    },
+    {
       "id": "2001",
       "title": "Infrastructure State Revolving Fund (ISRF) Program",
       "agency": "Infrastructure and Economic Development Bank",
@@ -2098,6 +2214,31 @@
       "applyUrl": "https://www.energy.ca.gov/solicitations/2025-04/pon-24-002-k-12-energy-efficiency-program-ktep"
     },
     {
+      "id": "195354",
+      "title": "Port Innovation, Education, and Readiness (PIER)",
+      "agency": "Workforce Development Board",
+      "summary": "The California Workforce Development Board (CWDB) is offering $4.5 million in grants for the Port Innovation, Education, and Readiness (PIER) Grant Program.",
+      "categories": [
+        "Disadvantaged Communities",
+        "Education",
+        "Employment, Labor & Training",
+        "Energy",
+        "Environment & Water",
+        "Housing, Community and Economic Development"
+      ],
+      "applicantTypes": [
+        "other"
+      ],
+      "counties": [
+        "Statewide"
+      ],
+      "openDate": null,
+      "closeDate": null,
+      "amountMin": null,
+      "amountMax": null,
+      "applyUrl": "https://cwdb.ca.gov/cwdb-home/grant-information/port-innovation-education-and-readiness/"
+    },
+    {
       "id": "1962",
       "title": "Project Acceleration Notes and Credit Enhancement Alternatives",
       "agency": "State Treasurer's Office",
@@ -2207,40 +2348,6 @@
       "amountMin": null,
       "amountMax": null,
       "applyUrl": "https://sdrc.ca.gov/proposition-4-2024-climate-bond/"
-    },
-    {
-      "id": "194676",
-      "title": "Prop 4 Invasive Species Grant",
-      "agency": "CA Department of Food and Agriculture",
-      "summary": "The Prop 4 Invasive Species Grant (ISG) supports efforts to minimize the ecological, economic, and human health impacts of invasive species that have been or are likely to be detected in California with preference for projects that restore and protect biodiversity and ecosystem health.",
-      "categories": [
-        "Agriculture",
-        "Animal Services",
-        "Disadvantaged Communities",
-        "Disaster Prevention & Relief",
-        "Education",
-        "Energy",
-        "Environment & Water",
-        "Health & Human Services",
-        "Housing, Community and Economic Development",
-        "Parks & Recreation",
-        "Science, Technology, and Research & Development"
-      ],
-      "applicantTypes": [
-        "business",
-        "nonprofit",
-        "other",
-        "public agency",
-        "tribal"
-      ],
-      "counties": [
-        "Statewide"
-      ],
-      "openDate": null,
-      "closeDate": null,
-      "amountMin": 250000,
-      "amountMax": 1000000,
-      "applyUrl": "https://www.iscc.ca.gov/climate-bond-funding.html"
     },
     {
       "id": "30926",
