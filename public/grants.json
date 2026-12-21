@@ -1,136 +1,9 @@
 {
-  "lastUpdated": "2026-12-15T11:59:54.088Z",
+  "lastUpdated": "2026-12-21T22:37:50.403Z",
   "source": "California Grants Portal via the California Open Data Portal",
   "resourceId": "111c8c88-21f6-453c-ae2c-b4785a0624f5",
-  "grantCount": 161,
+  "grantCount": 160,
   "grants": [
-    {
-      "id": "192621",
-      "title": "Trauma Recovery Center Grant Fiscal Year 27/28",
-      "agency": "Victim Compensation Board",
-      "summary": "The Trauma Recovery Center Grant funds centers throughout California that assist victims of violent crime. These centers provide wrap-around services and assist victims who are typically unserved and underserved communities.",
-      "categories": [
-        "Disadvantaged Communities",
-        "Health & Human Services"
-      ],
-      "applicantTypes": [
-        "business",
-        "individual",
-        "nonprofit",
-        "public agency",
-        "tribal"
-      ],
-      "counties": [
-        "Statewide"
-      ],
-      "openDate": "2026-10-14",
-      "closeDate": "2026-12-15",
-      "amountMin": null,
-      "amountMax": null,
-      "applyUrl": "https://victims.ca.gov/board/grant-opportunities/"
-    },
-    {
-      "id": "194406",
-      "title": "Delta-Based Decontamination Control Sites to Prevent the Spread of Golden Mussel",
-      "agency": "Department of Fish and Wildlife",
-      "summary": "The California Department of Fish and Wildlife (CDFW) is offering $6 million in grant funding to develop or enhance boating decontamination control efforts in the Sacramento-San Joaquin Delta (Delta). This funding supports projects that help prevent the spread of invasive golden mussel (Limnoperna fortunei) from the Delta, ensuring the long-term health of…",
-      "categories": [
-        "Environment & Water",
-        "Parks & Recreation"
-      ],
-      "applicantTypes": [
-        "business",
-        "individual",
-        "nonprofit",
-        "other",
-        "public agency",
-        "tribal"
-      ],
-      "counties": [
-        "Contra Costa",
-        "Sacramento",
-        "San Joaquin",
-        "Solano",
-        "Yolo"
-      ],
-      "openDate": "2026-11-03",
-      "closeDate": "2026-12-15",
-      "amountMin": null,
-      "amountMax": null,
-      "applyUrl": "https://wildlife.ca.gov/Conservation/Invasives/Species/Golden-Mussel#fundingopportunities"
-    },
-    {
-      "id": "191124",
-      "title": "Statewide Park Development and Community Revitalization Program (SPP) – Round 5 – Proposition 4",
-      "agency": "Department of Parks and Recreation",
-      "summary": "The Statewide Park Development and Community Revitalization Program (SPP) that helps support the acquisition and development of new parks and the renovation or expansion of existing parks in critically underserved and climate-vulnerable communities. Visit the California State Parks SPP webpage for information about the grant program and application process.",
-      "categories": [
-        "Disadvantaged Communities",
-        "Environment & Water",
-        "Health & Human Services",
-        "Parks & Recreation"
-      ],
-      "applicantTypes": [
-        "nonprofit",
-        "public agency"
-      ],
-      "counties": [
-        "Statewide"
-      ],
-      "openDate": "2026-08-28",
-      "closeDate": "2026-12-17",
-      "amountMin": 200000,
-      "amountMax": 8500000,
-      "applyUrl": "https://www.parks.ca.gov/spp"
-    },
-    {
-      "id": "191763",
-      "title": "2027 Nonpoint Source (NPS) Grant Program – Clean Water Act section 319(h)",
-      "agency": "State Water Resources Control Board",
-      "summary": "The NPS Grant Program seeks proposals for projects that reduce runoff of pollution to waters of the state, such as agricultural projects that reduce pesticide and nutrient runoff, improvement or decommissioning of dirt roads to reduce erosion and sediment runoff, streambank stabilization to reduce erosion and infrastructure improvements for ranching and…",
-      "categories": [
-        "Agriculture",
-        "Disadvantaged Communities",
-        "Environment & Water",
-        "Science, Technology, and Research & Development"
-      ],
-      "applicantTypes": [
-        "nonprofit",
-        "other",
-        "public agency",
-        "tribal"
-      ],
-      "counties": [
-        "Statewide"
-      ],
-      "openDate": "2026-09-18",
-      "closeDate": "2026-12-18",
-      "amountMin": 100000,
-      "amountMax": 1000000,
-      "applyUrl": "https://www.waterboards.ca.gov/water_issues/programs/nps/319grants.html"
-    },
-    {
-      "id": "194916",
-      "title": "2026 National School Lunch Program Equipment Assistance Grant",
-      "agency": "CA Department of Education",
-      "summary": "The intent of the grant funds is to allow School Food Authorities (SFA) to purchase food service equipment to serve healthier meals, replace outdated or worn equipment, improve procurement of foods, improve food safety, improve the lunchroom to be more appealing to students, help support the maintenance of an existing kitchen or the establishment of a new…",
-      "categories": [
-        "Education",
-        "Food & Nutrition"
-      ],
-      "applicantTypes": [
-        "other",
-        "public agency"
-      ],
-      "counties": [
-        "Statewide"
-      ],
-      "openDate": "2026-11-20",
-      "closeDate": "2026-12-18",
-      "amountMin": 1001,
-      "amountMax": 100000,
-      "applyUrl": "https://www.cde.ca.gov/ls/nu/sn/eag.asp"
-    },
     {
       "id": "162027",
       "title": "County Medical Services Program Loan Repayment Program (CMSPLRP) 2026 Application",
@@ -314,6 +187,26 @@
       "amountMin": null,
       "amountMax": null,
       "applyUrl": "https://www.parks.ca.gov/?page_id=21360"
+    },
+    {
+      "id": "195702",
+      "title": "Integrated Point-Source Carbon Capture and Advanced Combustion at Industrial Facilities",
+      "agency": "CA Energy Commission",
+      "summary": "The purpose of this solicitation is to fund demonstration projects that install point-source carbon capture equipment at California industrial facilities, coupled with advanced combustion system retrofits that increase CO2 concentration in flue gas, reduce fuel consumption, and lower NOx emissions.",
+      "categories": [
+        "Energy"
+      ],
+      "applicantTypes": [
+        "business"
+      ],
+      "counties": [
+        "Statewide"
+      ],
+      "openDate": "2026-12-18",
+      "closeDate": "2027-01-19",
+      "amountMin": 1000000,
+      "amountMax": 5992293,
+      "applyUrl": "https://www.energy.ca.gov/solicitations/2026-09/gfo-26-502-integrated-point-source-carbon-capture-and-advanced-combustion"
     },
     {
       "id": "194907",
@@ -553,6 +446,26 @@
       "applyUrl": "https://www.caloes.ca.gov/grant-announcement/fy-2026-27-california-state-nonprofit-security-grant-program-rfp/"
     },
     {
+      "id": "195726",
+      "title": "Equitable Building Decarbonization Tribal Direct Install Program: Application for Tribes",
+      "agency": "CA Energy Commission",
+      "summary": "The CEC's Equitable Building Decarbonization Tribal Direct Install Program announces the availability of up to $30 million for projects that will upgrade residential buildings with energy efficient electric appliances, energy efficiency improvements, and related measures.",
+      "categories": [
+        "Energy"
+      ],
+      "applicantTypes": [
+        "tribal"
+      ],
+      "counties": [
+        "Statewide"
+      ],
+      "openDate": "2026-12-18",
+      "closeDate": "2027-02-19",
+      "amountMin": null,
+      "amountMax": null,
+      "applyUrl": "https://www.energy.ca.gov/solicitations/2026-09/gfo-26-401-equitable-building-decarbonization-tribal-direct-install-program"
+    },
+    {
       "id": "83138",
       "title": "Permanent Local Housing Allocation/ 2024 PLHA NOFA",
       "agency": "Department of Housing and Community Development",
@@ -591,6 +504,83 @@
       "amountMin": null,
       "amountMax": null,
       "applyUrl": "https://www.hcd.ca.gov/grants-and-funding/programs-active/permanent-local-housing-allocation"
+    },
+    {
+      "id": "195663",
+      "title": "Cohort 4 California Farm to School Incubator Grant Program",
+      "agency": "CA Department of Food and Agriculture",
+      "summary": "The California Department of Food and Agriculture (CDFA) Cohort 4 2026 California Farm to School Incubator Grant Program will award competitive grants to support projects that cultivate equity, nurture students, build climate resilience, and create scalable and sustainable change.",
+      "categories": [
+        "Agriculture",
+        "Disadvantaged Communities",
+        "Education",
+        "Food & Nutrition"
+      ],
+      "applicantTypes": [
+        "business",
+        "individual",
+        "nonprofit",
+        "public agency",
+        "tribal"
+      ],
+      "counties": [
+        "Statewide"
+      ],
+      "openDate": "2026-12-18",
+      "closeDate": "2027-03-04",
+      "amountMin": null,
+      "amountMax": null,
+      "applyUrl": "https://www.cdfa.ca.gov/caf2sgrant/"
+    },
+    {
+      "id": "195684",
+      "title": "Distributed Electricity Backup Assets Program – Distributed Energy Resources (DERs) for Grid Reliability",
+      "agency": "CA Energy Commission",
+      "summary": "The California Energy Commission (CEC) announces the availability of up to $46,144,000, less any amounts allocated for state cost sharing for water utility projects, pursuant to Senate Bill 105 (Weiner, Chapter 104, Statutes of 2025) and Assembly Bill 113 (Gabriel, Chapter 248, Statutes of 2026), for a competitive grant solicitation through the Distributed…",
+      "categories": [
+        "Energy"
+      ],
+      "applicantTypes": [
+        "business",
+        "individual",
+        "nonprofit",
+        "other",
+        "public agency",
+        "tribal"
+      ],
+      "counties": [
+        "Statewide"
+      ],
+      "openDate": "2026-12-18",
+      "closeDate": "2027-04-11",
+      "amountMin": null,
+      "amountMax": null,
+      "applyUrl": "https://www.energy.ca.gov/solicitations/2026-10/gfo-26-503-distributed-electricity-backup-assets-program-distributed-energy"
+    },
+    {
+      "id": "195687",
+      "title": "Distributed Electricity Backup Assets Program – Distributed Energy Resources (DERs) for Grid Reliability",
+      "agency": "CA Energy Commission",
+      "summary": "The California Energy Commission (CEC) announces the availability of up to $46,144,000, less any amounts allocated for state cost sharing for water utility projects, pursuant to Senate Bill 105 (Weiner, Chapter 104, Statutes of 2025) and Assembly Bill 113 (Gabriel, Chapter 248, Statutes of 2026), for a competitive grant solicitation through the Distributed…",
+      "categories": [
+        "Energy"
+      ],
+      "applicantTypes": [
+        "business",
+        "individual",
+        "nonprofit",
+        "other",
+        "public agency",
+        "tribal"
+      ],
+      "counties": [
+        "Statewide"
+      ],
+      "openDate": "2026-12-17",
+      "closeDate": "2027-04-19",
+      "amountMin": 2000000,
+      "amountMax": 8000000,
+      "applyUrl": "https://www.energy.ca.gov/funding-opportunities"
     },
     {
       "id": "194472",
@@ -3294,7 +3284,7 @@
       "closeDate": null,
       "amountMin": null,
       "amountMax": null,
-      "applyUrl": "https://smmc.ca.gov/grants-redo/"
+      "applyUrl": "https://smmc.ca.gov/grants"
     },
     {
       "id": "117471",
@@ -3382,7 +3372,7 @@
       "closeDate": null,
       "amountMin": null,
       "amountMax": null,
-      "applyUrl": "https://smmc.ca.gov/grants-redo/"
+      "applyUrl": "https://smmc.ca.gov/grants"
     },
     {
       "id": "117498",
@@ -3540,29 +3530,6 @@
       "amountMin": null,
       "amountMax": null,
       "applyUrl": "https://water.ca.gov/-/media/DWR-Website/Web-Pages/Programs/Integrated-Regional-Water-Management/Urban-Streams-Restoration-Program/Files/FinalUSRP-Guidelines-and-PSP81126.pdf"
-    },
-    {
-      "id": "190194",
-      "title": "Watershed Resilience Conservation Implementation",
-      "agency": "Department of Water Resources",
-      "summary": "The Watershed Resilience Conservation Implementation grant program funds projects that reduce water use and improve water efficiency, helping communities save water and build resilience to drought and supply shortages.",
-      "categories": [
-        "Disadvantaged Communities",
-        "Environment & Water"
-      ],
-      "applicantTypes": [
-        "nonprofit",
-        "public agency",
-        "tribal"
-      ],
-      "counties": [
-        "Statewide"
-      ],
-      "openDate": null,
-      "closeDate": null,
-      "amountMin": null,
-      "amountMax": null,
-      "applyUrl": "https://water.ca.gov/Work-With-Us/Grants-And-Loans/watershed-resilience-program"
     },
     {
       "id": "79607",
